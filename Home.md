@@ -3,5 +3,5 @@
 
 # java
 - [swing](https://github.com/wintersweetgao/DocDir/wiki/swing)
-- [idea快捷键](https://github.com/wintersweetgao/DocDir/wiki/idea)
+- [idea](https://github.com/wintersweetgao/DocDir/wiki/idea)
 
