@@ -16,3 +16,13 @@
 -  Ctrl +  R 替换 
 -  Ctrl +  alt + L 代码格式化
 - alt +左键 列模式 
+
+# idea遇到问题解决
+- mvn clean -U install -Dmaven.test.skip=true     -U参数 ： 强制让maven检查所有的SNAPSHOT依赖更新，这样保证每次都以最新版本强制更新
+
+- run->配置->testng
+-Xms256m -Xmx1024m -XX:PermSize=256M -XX:MaxPermSize=512M
+
+- class找不到 ，mark as src , 不生成class文件 rebuild project，全部从新导入  
+- 安装插件 ：file->seting->plugmanage 先添加地址 ； 在搜索查询插件
+- 工程结构要符合maven规范 ，不然不能自动标记作为 src ,使不能生成类、或新建java文件。
