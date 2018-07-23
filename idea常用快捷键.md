@@ -1,0 +1,18 @@
+# idea常用快捷键
+- Ctrl+Shift+N (Navigate | File)  查找文件
+- Ctrl+N   查找类 ，2次N找jar
+- cmd + shift + F  全文查找
+- ctrl + D 复制当前行
+- cmd + Y 删除当前行
+- Shift + Enter Start new line 
+- Ctrl + G Go to line 
+- Ctrl + Shift + R Replace in path 
+- Shift + alt +上下 移动行 
+- 格式化import列表Ctrl+Alt+O，格式化代码Ctrl+Alt+L。
+- 类的继承关系则可用Ctrl+H打开类层次窗口
+- Ctrl +  alt + 《》键 ，返回上次访问的地方
+- 找方法用到的地方 alt+f7：右键 find usge  ; ctrl+alt+h
+-  Edit -> 'Edit as Table...'. 打开csv文件
+-  Ctrl +  R 替换 
+-  Ctrl +  alt + L 代码格式化
+- alt +左键 列模式 
