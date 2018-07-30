@@ -18,7 +18,7 @@
   - file-> new project -> create from archetype
   - pom中引入依赖
 
-'''
+`
     <dependencies>
         <dependency>
             <groupId>org.springframework</groupId>
@@ -27,4 +27,4 @@
             <scope>runtime</scope>
         </dependency>
     </dependencies>
-'''
+`
