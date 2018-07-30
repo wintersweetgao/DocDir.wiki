@@ -17,6 +17,7 @@
 # idea搭建maven工程
   - file-> new project -> create from archetype
   - pom中引入依赖
+
 '''
     <dependencies>
         <dependency>
