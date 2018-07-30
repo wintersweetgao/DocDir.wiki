@@ -2,14 +2,15 @@
  - localRepository设置
 <localRepository>D:\spring\m2</localRepository> 
  - profile设置
-`<repositories>
+<code>
+<repositories>
 <repository>
 <id>io.spring.repo.maven.release</id>
 <url>http://repo.spring.io/release/</url>
 <snapshots><enabled>false</enabled></snapshots>
 </repository>
 </repositories>'
-
+</code>
 # idea搭建maven工程
   - file-> new project -> create from archetype
   - pom中引入依赖
