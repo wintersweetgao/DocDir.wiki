@@ -9,7 +9,7 @@
 <url>http://repo.spring.io/release/</url>
 <snapshots><enabled>false</enabled></snapshots>
 </repository>
-</repositories>'
+</repositories>
 </code>
 
 # idea搭建maven工程
