@@ -2,7 +2,7 @@
  - localRepository设置
 <localRepository>D:\spring\m2</localRepository> 
  - profile设置
-`<repositories>`
+<repositories>
 <repository>
 <id>io.spring.repo.maven.release</id>
 <url>http://repo.spring.io/release/</url>
