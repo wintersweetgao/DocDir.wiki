@@ -1,10 +1,12 @@
 # maven 设置
  - localRepository设置
+
 `
 <localRepository>D:\spring\m2</localRepository>
 
 `
 - profile设置
+
 `
 	<repositories>
 	<repository>
