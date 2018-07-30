@@ -3,7 +3,6 @@
 
 `
 <localRepository>D:\spring\m2</localRepository>
-
 `
 - profile设置
 
