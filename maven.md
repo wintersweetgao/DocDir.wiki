@@ -8,10 +8,9 @@
   - 如下：X参数表示debug打开，如看下载哪个文件被卡住了。
   mvn archetype:generate -DgroupId=com.wintergao.spring -DartifactId=spring-parent -DarchetypeGroupId=org.codehaus.mojo.archetypes -DarchetypeArtifactId=pom-root -DinteractiveMode=false -DarchetypeCatalog=internal
   - 当用户不指定Archetype坐标的方式使用maven-archetype-plugin的时候，会得到一个Archetype列表供选择，这个列表的信息来源于名为archetype-catalog.xml的文件，你需要指定Archetype Catalog的来源，详细来说，就是你需要指定maven-archetype-plugin从什么地方读取archetype-catalog.xml文件。下面是Maven提供的几个Archetype Catalog的来源：
-
- - local:指向用户本地的Archetype Catalog.其位置尾~/.m2/archetype-catalog.xml,但是默认是不存在的，也就是为什么搜索找不到的原因
- - internal:这是maven-archetypr-plugin内置的Archetype Catalog
- - remote:指向maven中央仓库的Archetype Catalog，这是默认的Catalog来源，也就是说mvn archetype:generate指令默认情况下是从中央仓库读取archetype-catalog.xm，但一般情况下我们只需要读取内置的就可以了，在指令后面加Catalog来源
+   - local:指向用户本地的Archetype Catalog.其位置尾~/.m2/archetype-catalog.xml,但是默认是不存在的，也就是为什么搜索找不到的原因
+   - internal:这是maven-archetypr-plugin内置的Archetype Catalog
+   - remote:指向maven中央仓库的Archetype Catalog，这是默认的Catalog来源，也就是说mvn archetype:generate指令默认情况下是从中央仓库读取archetype-catalog.xm，但一般情况下我们只需要读取内置的就可以了，在指令后面加Catalog来源
 
 ## 构建maven私服服务器   
    - sonatype有2个版本OOS开源版本 ,prd专业版收费
