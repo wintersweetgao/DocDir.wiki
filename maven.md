@@ -15,3 +15,4 @@
    - 温蒂访问 http://localhost:8081/
    - 登陆sign in -> 默认的用户名是：admin，密码：admin123。
    - [安装及配置官网](https://help.sonatype.com/repomanager3#admin-repositories)
+   - 这个一直连接不上还是，不知道是公司网络做了拦截还是其他
