@@ -4,8 +4,9 @@
   下载专业版，可以购买或找注册码
 - [WINDOWS的激活码](https://blog.csdn.net/Charles_ke/article/details/79698831),激活码可能会被封杀。
  
-# [idea中git配置](https://blog.csdn.net/qq_27467601/article/details/78720839)
+# idea中git配置
 - idea中的git使用，要本机安装git,idea中配置才可以。
+- [相关参考](https://blog.csdn.net/qq_27467601/article/details/78720839)
 
 # idea常用快捷键
 - Ctrl+Shift+N (Navigate | File)  查找文件
