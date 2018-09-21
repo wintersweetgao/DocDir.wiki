@@ -1,6 +1,5 @@
 ## github文档及完成hellword
-- github向导
-  - [参考](https://guides.github.com),有git、maskdown等介绍文档
+- github向导 [参考](https://guides.github.com),有git、maskdown等介绍文档
 
 
 ## 完成hello-world完成git流程
