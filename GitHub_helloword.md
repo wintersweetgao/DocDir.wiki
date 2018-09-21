@@ -4,4 +4,4 @@
 
 ## 完成hello-world完成git流程
 - 参见创建master、分支、提交、pull、merge流程
--  [hell-world](https://guides.github.com/activities/hello-world/)
+-  [hell-world](https://guides.github.com/activities/hello-world/
