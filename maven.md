@@ -12,6 +12,9 @@
     2. internal:这是maven-archetypr-plugin内置的Archetype Catalog
     3. remote:指向maven中央仓库的Archetype Catalog，这是默认的Catalog来源，也就是说mvn archetype:generate指令默认情况下是从中央仓库读取archetype-catalog.xm，但一般情况下我们只需要读取内置的就可以了，在指令后面加Catalog来源
 
+- maven assembly
+  - [生成exe文件] (https://blog.csdn.net/bitcarmanlee/article/details/54861014)
+
 ## 构建maven私服服务器   
    - sonatype有2个版本OOS开源版本 ,prd专业版收费
    - [下载sonatype](https://help.sonatype.com/repomanager3/download)
