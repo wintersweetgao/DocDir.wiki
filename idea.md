@@ -3,6 +3,9 @@
 - [下载](https://www.jetbrains.com/idea/download/#section=windows) ,分社区版和专业版本，社区版功能会少些有时还有bug;
   下载专业版，可以购买或找注册码
 - [WINDOWS的激活码](https://blog.csdn.net/Charles_ke/article/details/79698831),激活码可能会被封杀。
+
+# 代码格式
+- [google code style](http://www.mamicode.com/info-detail-1356079.html)
  
 # idea中git配置
 - idea中的git使用，要本机安装git,idea中配置才可以。
