@@ -1,4 +1,4 @@
-# swing中的线程
+# swing
 
 - [教程](https://www.yiibai.com/swing/home.html)
 - [参见文档](https://www.jianshu.com/p/54d2d7c6b201)
