@@ -6,11 +6,6 @@
 - [备用激活方法](https://blog.csdn.net/qq_33833327/article/details/77988280?locationNum=9&fps=1)
 # 代码格式
 - [google code style](http://www.mamicode.com/info-detail-1356079.html)
- 
-# idea中git配置
-- idea中的git使用，要本机安装git,idea中配置才可以。
-- [配置参考](https://blog.csdn.net/qq_27467601/article/details/78720839)
-- [native和build in](https://www.jianshu.com/p/d5572091b46d)
 
 # idea常用快捷键
 - Ctrl+Shift+N (Navigate | File)  查找文件
