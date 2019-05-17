@@ -1,6 +1,6 @@
 # github
  - [注册页面功能](https://github.com/wintersweetgao/DocDir/wiki/github)
- - [文档及完成helloword整体github流程](https://github.com/wintersweetgao/DocDir/wiki/GitHub_helloword)
+ - [文档](https://github.com/wintersweetgao/DocDir/wiki/GitHub_doc)
  
 # java
 - [swing](https://github.com/wintersweetgao/DocDir/wiki/swing)
