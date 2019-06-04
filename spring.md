@@ -13,3 +13,6 @@
 （2）war exploded模式是直接把文件夹、jsp页面 、classes等等移到Tomcat 部署文件夹里面，进行加载部署。因此这种方式支持热部署，一般在开发的时候也是用这种方式
   (3) [idea application context](https://blog.csdn.net/qq_36666651/article/details/78509393)
 - 修改类 还是要 mvn install后重新重启下tomcat
+
+## [spring表达式语言](https://blog.csdn.net/icarus_wang/article/details/51660089)
+## [bean的生命周期](https://blog.csdn.net/w_linux/article/details/80086950)
