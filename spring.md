@@ -4,6 +4,7 @@
 
 # spring web搭建
 *  [xml方式搭建](https://www.cnblogs.com/shang-shang/p/7477607.html)
+* [xml方式搭建](https://www.cnblogs.com/xiaoxiaoyu0707/p/9897481.html)
 - 遇到的问题 add framework support [没有spring怎么办](https://ask.csdn.net/questions/391520)  
 - [idea帮助地址](http://www.jetbrains.com/help/idea/installation-guide.html?section=Windows)
 -[tomcat环境配置](https://www.cnblogs.com/Knowledge-has-no-limit/p/7240585.html)
